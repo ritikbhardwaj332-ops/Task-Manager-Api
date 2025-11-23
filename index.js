@@ -7,8 +7,6 @@ const path = require("path");
 const app = express();
 app.use(express.json());
 
-// const TASKS_FILE = "./task.json";
-
 let port = 3000;    // assigning port to an app then listening to that app using app.listen
 
 app.get('/', function(req , res) {
